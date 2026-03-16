@@ -1,0 +1,458 @@
+{
+  "hero": {
+    "title": "Solusi dukungan manajemen berat badan untuk orang sibuk",
+    "subtitle": "Mendukung metabolisme – mengontrol nafsu makan mempertahankan energi",
+    "benefits": {
+      "reduces_cravings": "Mengurangi nafsu makan",
+      "boosts_metabolism": "Meningkatkan metabolisme",
+      "maintains_energy": "Mempertahankan energi"
+    }
+  },
+  "common": {
+    "loading_products": "Memuat produk...",
+    "failed_load_products": "Gagal memuat produk",
+    "per_piece": "/ buah"
+  },
+  "posts_section": {
+    "title": "Postingan terbaru Pharmacy Mart",
+    "subtitle": "Tips, riset, dan pembaruan produk pilihan untuk Anda.",
+    "load_error": "Gagal memuat postingan",
+    "empty": "Belum ada postingan saat ini.",
+    "date_fallback": "Sedang diperbarui",
+    "view_count": "{count} kali dilihat",
+    "no_excerpt": "Konten detail akan segera hadir.",
+    "read_more": "Baca selengkapnya"
+  },
+  "posts_detail": {
+    "loading": "Memuat postingan...",
+    "not_found": "Postingan tidak ditemukan",
+    "error": "Gagal memuat postingan",
+    "back_home": "Kembali ke Beranda",
+    "view_count": "{count} kali dilihat",
+    "published_at": "Dipublikasikan {date}",
+    "updated_at": "Diperbarui {date}",
+    "no_content": "Konten akan segera diperbarui."
+  },
+  "benefits_section": {
+    "title": "MANFAAT (MEKANISME DUAL-ACTION)",
+    "description": "Tizaro bekerja melalui mekanisme Dual Agonist terobosan (aksi ganda) yang menargetkan reseptor hormon GIP dan GLP-1, memberikan hasil yang superior dibandingkan generasi sebelumnya.",
+    "list": {
+      "appetite_control": {
+        "title": "Mengontrol nafsu makan:",
+        "description": "Bekerja langsung pada pusat kontrol nafsu makan otak, membantu pengguna merasa kurang lapar, efektif mengurangi keinginan untuk makanan manis dan karbohidrat."
+      },
+      "digestion": {
+        "title": "Memperlambat pencernaan:",
+        "description": "Membuat makanan tetap di perut lebih lama, menciptakan rasa kenyang yang berkepanjangan bahkan setelah makan dalam jumlah kecil."
+      },
+      "metabolism": {
+        "title": "Meningkatkan metabolisme:",
+        "description": "Mendukung tubuh dalam memproses gula dan lemak berlebih lebih efisien, bahkan tanpa olahraga intensitas tinggi."
+      },
+      "clinical_results": {
+        "title": "Hasil Klinis:",
+        "description": "Terbukti secara klinis membantu mengurangi 15% – 20% berat badan setelah menyelesaikan kursus pengobatan lengkap."
+      }
+    }
+  },
+  "ingredients": {
+    "title": "BAHAN",
+    "active_ingredient": {
+      "label": "Bahan Aktif:",
+      "value": "Tirzepatide."
+    },
+    "origin": {
+      "label": "Asal:",
+      "value": "Peptida Sintetis"
+    },
+    "important_note": {
+      "label": "Catatan Penting:",
+      "value": "Produk tidak mengandung bahan yang berasal dari hewan (Non-Animal Origin)."
+    }
+  },
+  "dosage": {
+    "title": "EFEK SETIAP DOSIS (PROTOKOL PENGOBATAN)",
+    "description": "Tizaro tidak digunakan secara sembarangan tetapi mengikuti protokol Escalating Ladder untuk memungkinkan tubuh beradaptasi secara bertahap dan mencegah shock obat.",
+    "doses": {
+      "starter": {
+        "title": "2.5 mg (Paket Starter)",
+        "target": "Target: Pengguna pertama kali di bulan pertama (Minggu 1–4).",
+        "effect": "Efek: Membantu tubuh terbiasa dengan obat. Tidak ada penurunan berat badan yang signifikan yang diharapkan selama fase ini."
+      },
+      "treatment": {
+        "title": "5 mg (Dosis Pengobatan – Penurunan Berat Badan Dimulai)",
+        "target": "Target: Bulan kedua (Minggu 5–8).",
+        "effect": "Efek: Memulai pembakaran lemak dan penurunan berat badan yang nyata. Ini adalah dosis pemeliharaan standar untuk mereka yang merespon dengan baik."
+      },
+      "enhanced": {
+        "title": "7.5 mg – 10 mg (Dosis Ditingkatkan)",
+        "target": "Target: Individu dengan tipe tubuh yang resisten, obesitas jangka panjang, atau mereka yang mengalami stagnasi pada 5 mg.",
+        "effect": "Efek: Menembus plateau penurunan berat badan dan mempercepat hilangnya lemak lebih kuat."
+      },
+      "maximum": {
+        "title": "12.5 mg – 15 mg (Dosis Maksimum)",
+        "target": "Target: Digunakan hanya di bawah indikasi medis atau ketika dosis yang lebih rendah tidak lagi menghasilkan hasil. Jangan pernah mulai dengan dosis ini sendiri."
+      }
+    }
+  },
+  "warnings": {
+    "title": "PERINGATAN DOKTER & EFEK SAMPING",
+    "description": "Pelanggan harus diberitahu dengan jelas sebelumnya untuk mempersiapkan mental (Ini membantu mencegah kepanikan dan pengembalian produk ketika reaksi ringan terjadi).",
+    "common_side_effects": {
+      "title": "Efek Samping Umum (Umumnya Dapat Diterima):",
+      "digestive": {
+        "label": "Masalah pencernaan:",
+        "description": "Mual (sering terjadi saat mulai suntikan atau meningkatkan dosis), kembung, bersendawa, konstipasi ringan atau diare."
+      },
+      "advice": {
+        "label": "Saran:",
+        "description": "Ini biasanya hilang dengan sendirinya setelah 2–3 minggu ketika tubuh menyesuaikan diri dengan obat. Disarankan untuk makan lebih sering dalam porsi kecil dan minum banyak air."
+      }
+    },
+    "contraindications": {
+      "title": "Kontraindikasi (JANGAN JUAL ke kelompok ini):",
+      "pregnant": "Wanita yang hamil atau menyusui.",
+      "children": "Anak-anak di bawah 18 tahun.",
+      "thyroid": "Individu dengan riwayat pribadi atau keluarga Karsinoma Tiroid Meduler (MTC).",
+      "endocrine": "Individu dengan sindrom Multiple Endocrine Neoplasia tipe 2 (MEN 2).",
+      "pancreatitis": "Orang dengan pankreatitis akut atau gagal ginjal berat."
+    }
+  },
+  "trust_badges": {
+    "authentic": "100% Asli",
+    "non_animal": "Non-Animal Origin",
+    "cold_chain": "Pengiriman Cold Chain"
+  },
+  "contact": {
+    "tagline": "Solusi dukungan manajemen berat badan untuk orang sibuk",
+    "connect_with_us": "Hubungi kami",
+    "contact_us": "Hubungi Kami",
+    "business_hours": "Jam kerja: 08:00 – 22:00",
+    "hotline": "Hotline: +60 17-892 0613",
+    "email": "Email: pharmacytimart@gmail.com",
+    "policies": "Kebijakan",
+    "shipping_policy": "Kebijakan Pengiriman",
+    "refund_policy": "Kebijakan Pengembalian",
+    "privacy_policy": "Kebijakan Privasi",
+    "shipping_partners": "Mitra Pengiriman"
+  },
+  "policy_pages": {
+    "support_email": "pharmacytimart@gmail.com",
+    "back_home": "Kembali ke Beranda",
+    "shipping": {
+      "title": "Shipping Policy",
+      "sections": {
+        "processing_time": {
+          "title": "1. Processing Time",
+          "description": "All orders are processed within 1-2 business days. Orders are not shipped or delivered on weekends or holidays. If we are experiencing a high volume of orders, shipments may be delayed by a few days. Please allow additional days in transit for delivery."
+        },
+        "shipping_rates": {
+          "title": "2. Shipping Rates & Delivery Estimates",
+          "items": {
+            "standard": "Standard Shipping: 7-14 business days.",
+            "express": "Express Shipping: 3-5 business days.",
+            "charges": "Shipping charges for your order will be calculated and displayed at checkout."
+          }
+        },
+        "tracking": {
+          "title": "3. Shipment Confirmation & Order Tracking",
+          "description": "You will receive a Shipment Confirmation email once your order has shipped containing your tracking number(s). The tracking number will be active within 24 hours."
+        },
+        "customs": {
+          "title": "4. Customs, Duties, and Taxes",
+          "description": "Tizaro is not responsible for any customs and taxes applied to your order. All fees imposed during or after shipping are the responsibility of the customer (tariffs, taxes, etc.)."
+        },
+        "damages": {
+          "title": "5. Damages",
+          "description": "Tizaro is not liable for any products damaged or lost during shipping. If you received your order damaged, please contact the shipment carrier to file a claim. Please save all packaging materials and damaged goods before filing a claim."
+        }
+      }
+    },
+    "refund": {
+      "title": "Refund & Return Policy",
+      "sections": {
+        "returns": {
+          "title": "1. Returns",
+          "description": "You have 30 calendar days to return an item from the date you received it. To be eligible for a return, your item must be unused and in the same condition that you received it. Your item must be in the original packaging (unopened/sealed). Due to health and safety regulations, we cannot accept returns on opened consumables."
+        },
+        "refunds": {
+          "title": "2. Refunds",
+          "description": "Once we receive your item, we will inspect it and notify you that we have received your returned item. We will immediately notify you on the status of your refund after inspecting the item. If your return is approved, we will initiate a refund to your original method of payment (Credit Card/USDT). You will receive the credit within a certain amount of days, depending on your card issuer's policies."
+        },
+        "shipping_costs": {
+          "title": "3. Shipping Costs",
+          "description": "You will be responsible for paying for your own shipping costs for returning your item. Shipping costs are non-refundable."
+        },
+        "contact": {
+          "title": "4. Contact Us",
+          "description": "If you have any questions on how to return your item to us, contact us at: {email}"
+        }
+      }
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": {
+        "information_we_collect": {
+          "title": "1. Information We Collect",
+          "description": "We collect information you provide directly to us when you make a purchase, create an account, or contact us. This includes:",
+          "items": {
+            "name": "Name",
+            "billing": "Billing Address",
+            "shipping": "Shipping Address",
+            "payment": "Payment Information (processed securely via third-party gateways)",
+            "email": "Email Address",
+            "phone": "Phone Number"
+          }
+        },
+        "how_we_use": {
+          "title": "2. How We Use Your Information",
+          "description": "We use the information we collect to:",
+          "items": {
+            "fulfill": "Fulfill and manage your orders.",
+            "communicate": "Communicate with you about your account or transactions.",
+            "marketing": "Send you marketing communications (only if you opted in).",
+            "analyze": "Monitor and analyze trends to improve our website."
+          }
+        },
+        "data_security": {
+          "title": "3. Data Security",
+          "description": "We implement a variety of security measures to maintain the safety of your personal information. Your payment information is encrypted and transmitted via Secure Socket Layer (SSL) technology. We do not store your credit card information on our servers."
+        },
+        "third_party": {
+          "title": "4. Third-Party Disclosure",
+          "description": "We do not sell, trade, or otherwise transfer your Personally Identifiable Information to outside parties unless we provide users with advance notice. This does not include website hosting partners and other parties who assist us in operating our website (e.g., shipping carriers), so long as those parties agree to keep this information confidential."
+        },
+        "cookies": {
+          "title": "5. Cookies",
+          "description": "We use cookies to help us remember and process the items in your shopping cart and understand your preferences for future visits."
+        }
+      }
+    }
+  },
+  "footer": {
+    "copyright": "Hak Cipta © 2025 Tizaro.",
+    "disclaimer": "Penafian Medis: Produk ini adalah solusi dukungan manajemen berat badan medis. Hasil dapat bervariasi tergantung pada fisiologi individu. Informasi di situs web hanya untuk referensi, silakan ikuti bimbingan profesional kesehatan."
+  },
+  "navigation": {
+    "home": "Beranda",
+    "products": "Produk",
+    "contact": "Kontak",
+    "account": "Akun"
+  },
+  "products_page": {
+    "description": "Jelajahi koleksi lengkap produk kesehatan berkualitas kami",
+    "empty": "Tidak ada produk yang tersedia saat ini",
+    "search_placeholder": "Cari produk...",
+    "categories": "Kategori",
+    "all_categories": "Semua Kategori",
+    "no_results": "Tidak ada produk yang sesuai dengan filter Anda",
+    "clear_filters": "Hapus Filter",
+    "showing_results": "Menampilkan {count} produk"
+  },
+  "cart": {
+    "loading": "Memuat keranjang...",
+    "empty_title": "Keranjang kosong",
+    "empty_description": "Anda belum menambahkan produk apa pun ke keranjang",
+    "continue_shopping": "Lanjut berbelanja",
+    "title": "Keranjang",
+    "item": "barang",
+    "items": "barang",
+    "clear_all": "Hapus semua",
+    "subtotal": "Subtotal:",
+    "shipping": "Ongkir:",
+    "discount": "Diskon:",
+    "total": "Total:",
+    "checkout": "Checkout"
+  },
+  "faq": {
+    "title": "Pertanyaan yang Sering Diajukan",
+    "subtitle": "Temukan jawaban untuk pertanyaan umum tentang solusi manajemen berat badan Tizaro",
+    "contact_note": "Masih ada pertanyaan? Hubungi tim dukungan kami untuk bantuan yang dipersonalisasi.",
+    "items": [
+      {
+        "question": "Apa itu Tizaro dan bagaimana cara kerjanya?",
+        "answer": "Tizaro adalah solusi manajemen berat badan medis yang mengandung Tirzepatide, yang bekerja melalui mekanisme Dual Agonist terobosan. Ini menargetkan reseptor hormon GIP dan GLP-1 untuk mengontrol nafsu makan, memperlambat pencernaan, dan meningkatkan metabolisme, memberikan hasil penurunan berat badan yang superior."
+      },
+      {
+        "question": "Berapa lama waktu yang dibutuhkan untuk melihat hasil dengan Tizaro?",
+        "answer": "Hasil bervariasi pada setiap individu, tetapi sebagian besar pengguna mulai melihat efek penurunan berat badan yang nyata mulai dari bulan kedua (dosis 5mg). Dosis starter 2.5mg di bulan pertama membantu tubuh Anda beradaptasi dengan obat. Secara klinis, pengguna dapat mengharapkan pengurangan 15-20% berat badan setelah menyelesaikan kursus pengobatan lengkap."
+      },
+      {
+        "question": "Apa efek samping yang umum?",
+        "answer": "Efek samping umum termasuk masalah pencernaan seperti mual (terutama saat memulai atau meningkatkan dosis), kembung, bersendawa, dan konstipasi ringan atau diare. Ini biasanya hilang dalam 2-3 minggu ketika tubuh Anda menyesuaikan diri. Disarankan untuk makan dalam porsi kecil dan sering serta minum banyak air."
+      },
+      {
+        "question": "Siapa yang TIDAK boleh menggunakan Tizaro?",
+        "answer": "Tizaro tidak boleh digunakan oleh wanita hamil atau menyusui, anak-anak di bawah 18 tahun, individu dengan riwayat pribadi/keluarga Karsinoma Tiroid Meduler (MTC) atau sindrom Multiple Endocrine Neoplasia tipe 2 (MEN 2), dan orang dengan pankreatitis akut atau gagal ginjal berat."
+      },
+      {
+        "question": "Bagaimana saya harus mengikuti protokol dosis?",
+        "answer": "Tizaro mengikuti protokol Escalating Ladder: Mulai dengan 2.5mg untuk minggu 1-4 (fase adaptasi), kemudian 5mg untuk minggu 5-8 (penurunan berat badan dimulai). Dosis lebih tinggi 7.5-10mg atau 12.5-15mg dapat digunakan untuk kasus resisten atau plateau, tetapi hanya di bawah bimbingan medis. Jangan pernah mulai dengan dosis tinggi."
+      },
+      {
+        "question": "Apakah Tizaro aman dan asli?",
+        "answer": "Ya, Tizaro adalah 100% asli dengan asal peptida sintetis dan tidak mengandung bahan yang berasal dari hewan (Non-Animal Origin). Kami memastikan pengiriman cold chain untuk menjaga integritas dan efektivitas produk. Selalu beli dari sumber yang berwenang untuk menjamin keaslian."
+      }
+    ]
+  },
+  "cta_form": {
+    "title": "Dapatkan Konsultasi Gratis Anda",
+    "subtitle": "Tinggalkan informasi Anda dan ahli kami akan menghubungi Anda untuk saran manajemen berat badan yang dipersonalisasi",
+    "name_label": "Nama Lengkap",
+    "name_placeholder": "Masukkan nama lengkap Anda",
+    "whatsapp_label": "Nomor WhatsApp",
+    "phone_placeholder": "123456789",
+    "notes_label": "Catatan Tambahan",
+    "notes_placeholder": "Ceritakan tentang tujuan manajemen berat badan Anda atau pertanyaan khusus...",
+    "submit_button": "Dapatkan Konsultasi Gratis",
+    "submitting": "Mengirim...",
+    "success_message": "Terima kasih! Kami akan menghubungi Anda segera melalui WhatsApp.",
+    "error_message": "Maaf, terjadi kesalahan. Silakan coba lagi atau hubungi kami langsung.",
+    "privacy_note": "Informasi Anda aman dan hanya akan digunakan untuk tujuan konsultasi."
+  },
+  "social": {
+    "contact_us": "Hubungi Kami",
+    "open_menu": "Buka menu kontak",
+    "close_menu": "Tutup menu kontak"
+  },
+  "payment": {
+    "method": "Metode Pembayaran",
+    "bank_transfer": "Transfer Bank",
+    "bank_transfer_desc": "Bayar melalui transfer bank atau kode QR",
+    "cod": "Bayar di Tempat (COD)",
+    "cod_desc": "Bayar saat barang diterima",
+    "select_method": "Silakan pilih metode pembayaran"
+  },
+  "chatbot": {
+    "title": "Asisten Virtual",
+    "subtitle": "Selalu siap membantu",
+    "openChat": "Buka chat",
+    "close": "Tutup",
+    "send": "Kirim pesan",
+    "inputPlaceholder": "Ketik pesan Anda...",
+    "welcomeMessage": "Halo! Bagaimana saya bisa membantu Anda hari ini?",
+    "greetingMessage": "Halo {name}! Bagaimana saya bisa membantu Anda hari ini?",
+    "autoResponse": "Terima kasih atas pesan Anda. Tim kami akan segera merespons. Anda juga dapat menghubungi kami melalui WhatsApp untuk bantuan lebih cepat.",
+    "form": {
+      "title": "Mari berkenalan",
+      "description": "Silakan isi informasi Anda untuk mulai chat",
+      "name": "Nama Lengkap",
+      "namePlaceholder": "Masukkan nama Anda",
+      "email": "Email",
+      "emailPlaceholder": "Masukkan email Anda",
+      "continue": "Lanjut ke Chat"
+    }
+  },
+  "payment_popup": {
+    "title": "Pindai kode QR untuk membayar",
+    "qr_alt": "Kode QR pembayaran",
+    "instructions_title": "Petunjuk pembayaran",
+    "step1": "Buka aplikasi perbankan Anda",
+    "step2": "Pindai kode QR di atas",
+    "step3": "Konfirmasi informasi dan selesaikan pembayaran",
+    "step4": "Klik tombol \"Konfirmasi transfer selesai\" di bawah",
+    "confirm_button": "Konfirmasi transfer selesai",
+    "back_button": "Kembali",
+    "processing": "Memproses..."
+  },
+  "success_page": {
+    "title": "Pesanan Berhasil Dibuat!",
+    "thank_you": "Terima kasih atas pesanan Anda",
+    "order_id": "ID Pesanan",
+    "description": "Kami telah menerima pesanan Anda dan akan segera memprosesnya. Anda akan menerima email konfirmasi dengan detail pesanan.",
+    "payment_notice": "Kami memerlukan waktu sekitar 30 menit untuk mengonfirmasi bahwa Anda telah membayar barang tersebut. Setelah kami berhasil mengonfirmasi, kami akan mengajukan permintaan pengiriman untuk Anda.",
+    "what_next": "Apa yang terjadi selanjutnya?",
+    "step1": "Email konfirmasi pesanan akan dikirim ke email Anda yang terdaftar",
+    "step2": "Tim kami akan memproses dan menyiapkan pesanan Anda",
+    "step3": "Anda akan menerima informasi pelacakan setelah dikirim",
+    "back_home": "Kembali ke Beranda",
+    "continue_shopping": "Lanjutkan Berbelanja"
+  },
+  "auth": {
+    "errors": {
+      "generic": "Terjadi kesalahan. Silakan coba lagi."
+    },
+    "buttons": {
+      "processing": "Memproses..."
+    },
+    "validation": {
+      "email_required": "Masukkan email yang valid.",
+      "password_required": "Kata sandi minimal 6 karakter."
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Kata sandi",
+      "referral": "Kode referral"
+    },
+    "placeholders": {
+      "email": "nama@contoh.com",
+      "password": "Masukkan kata sandi",
+      "referral": "Kode referral (opsional)"
+    },
+    "highlights": {
+      "secure": "Keamanan",
+      "encrypted": "Data dienkripsi end-to-end",
+      "support": "Dukungan",
+      "hours": "Bantuan setiap saat",
+      "referral": "Hadiah referral",
+      "checkout": "Kecepatan checkout",
+      "checkout_fast": "Simpan data untuk checkout lebih cepat"
+    },
+    "login": {
+      "badge": "Selamat datang kembali",
+      "title": "Masuk ke Pharmacy Mart",
+      "subtitle": "Akses akun untuk lacak pesanan dan checkout lebih cepat.",
+      "welcome": "Hai lagi",
+      "form_title": "Masuk",
+      "cta_label": "Login aman",
+      "action": "Masuk",
+      "no_account": "Belum punya akun?",
+      "go_register": "Buat akun",
+      "success": "Berhasil masuk!",
+      "failed": "Email atau kata sandi salah.",
+      "back_home": "Kembali ke Beranda"
+    },
+    "register": {
+      "badge": "Baru di sini?",
+      "title": "Buat akun Pharmacy Mart",
+      "subtitle": "Simpan data dan nikmati keuntungan referral.",
+      "welcome": "Selamat datang",
+      "form_title": "Buat akun",
+      "cta_label": "Daftar 1 menit",
+      "action": "Buat akun",
+      "referral_hint": "Masukkan kode teman untuk kumpulkan hadiah.",
+      "referral_optional": "Biarkan kosong jika tidak punya kode.",
+      "has_account": "Sudah punya akun?",
+      "go_login": "Masuk",
+      "success": "Akun berhasil dibuat! Kamu sudah masuk.",
+      "back_home": "Kembali ke Beranda"
+    },
+    "login_required": "Silakan masuk untuk melanjutkan checkout."
+  },
+  "account": {
+    "title": "Akun Anda",
+    "subtitle": "Kelola detail dan referral",
+    "login_required": "Silakan masuk untuk melihat akun Anda.",
+    "back_home": "Kembali ke Beranda",
+    "logout": "Keluar",
+    "logout_success": "Anda telah keluar.",
+    "info": {
+      "title": "Profil",
+      "email": "Email",
+      "phone": "Telepon"
+    },
+    "referral": {
+      "title": "Referral",
+      "description": "Bagikan link ini ke teman untuk mendapatkan hadiah.",
+      "label": "Aktif",
+      "code": "Kode:",
+      "none": "Tidak tersedia",
+      "link_label": "Link referral",
+      "copy": "Salin link",
+      "copied": "Link referral disalin!",
+      "copied_short": "Disalin!",
+      "copy_failed": "Tidak bisa menyalin link. Coba lagi.",
+      "unavailable": "Link referral tidak tersedia"
+    }
+  }
+}

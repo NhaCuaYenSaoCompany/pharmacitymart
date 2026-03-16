@@ -1,0 +1,458 @@
+{
+  "hero": {
+    "title": "Weight management support solution for busy people",
+    "subtitle": "Supports metabolism – controls cravings maintains energy",
+    "benefits": {
+      "reduces_cravings": "Reduces cravings",
+      "boosts_metabolism": "Boosts metabolism",
+      "maintains_energy": "Maintains energy"
+    }
+  },
+  "common": {
+    "loading_products": "Loading products...",
+    "failed_load_products": "Failed to load products",
+    "per_piece": "/ piece"
+  },
+  "posts_section": {
+    "title": "Latest from Pharmacy Mart",
+    "subtitle": "Tips, research, and product updates curated for you.",
+    "load_error": "Failed to load posts",
+    "empty": "No posts available right now.",
+    "date_fallback": "Updating",
+    "view_count": "{count} views",
+    "no_excerpt": "Stay tuned for more details.",
+    "read_more": "Read more"
+  },
+  "posts_detail": {
+    "loading": "Loading post...",
+    "not_found": "Post not found",
+    "error": "Failed to load post",
+    "back_home": "Back to Home",
+    "view_count": "{count} views",
+    "published_at": "Published {date}",
+    "updated_at": "Updated {date}",
+    "no_content": "Content will be updated soon."
+  },
+  "benefits_section": {
+    "title": "BENEFITS (DUAL-ACTION MECHANISM)",
+    "description": "Tizaro works through a breakthrough Dual Agonist mechanism (dual action) that targets both GIP and GLP-1 hormone receptors, delivering superior results compared to previous generations.",
+    "list": {
+      "appetite_control": {
+        "title": "Controls appetite cravings:",
+        "description": "Acts directly on the brain appetite control center, helping users feel less hungry, effectively curbing cravings for sweets and carbohydrates."
+      },
+      "digestion": {
+        "title": "Slows down digestion:",
+        "description": "Keeps food in the stomach longer, creating a prolonged feeling of fullness even after eating small amounts."
+      },
+      "metabolism": {
+        "title": "Boosts metabolism:",
+        "description": "Supports the body in processing sugar and excess fat more efficiently, even without high-intensity exercise."
+      },
+      "clinical_results": {
+        "title": "Clinical Results:",
+        "description": "Clinically proven to help reduce 15% – 20% of body weight after completing a full treatment course."
+      }
+    }
+  },
+  "ingredients": {
+    "title": "INGREDIENTS",
+    "active_ingredient": {
+      "label": "Active Ingredient:",
+      "value": "Tirzepatide."
+    },
+    "origin": {
+      "label": "Origin:",
+      "value": "Synthetic Peptide"
+    },
+    "important_note": {
+      "label": "Important Note:",
+      "value": "The product contains no ingredients of animal origin (Non-Animal Origin)."
+    }
+  },
+  "dosage": {
+    "title": "EFFECTS OF EACH DOSAGE (TREATMENT PROTOCOL)",
+    "description": "Tizaro is not used arbitrarily but follows an Escalating Ladder protocol to allow the body to adapt gradually and prevent medication shock.",
+    "doses": {
+      "starter": {
+        "title": "2.5 mg (Starter Pack)",
+        "target": "Target: First-time users in the first month (Weeks 1–4).",
+        "effect": "Effect: Helps the body get used to the medication. No significant weight loss is expected during this phase."
+      },
+      "treatment": {
+        "title": "5 mg (Treatment Dose – Weight Loss Begins)",
+        "target": "Target: Second month (Weeks 5–8).",
+        "effect": "Effect: Starts real fat-burning and weight loss. This is the standard maintenance dose for those who respond well."
+      },
+      "enhanced": {
+        "title": "7.5 mg – 10 mg (Enhanced Dose)",
+        "target": "Target: Individuals with resistant body types, long-term obesity, or those who have plateaued at 5 mg.",
+        "effect": "Effect: Breaks through weight loss plateaus and accelerates fat loss more powerfully."
+      },
+      "maximum": {
+        "title": "12.5 mg – 15 mg (Maximum Dose)",
+        "target": "Target: Used only under medical indication or when lower doses no longer produce results. Never start with this dose on your own."
+      }
+    }
+  },
+  "warnings": {
+    "title": "DOCTOR WARNINGS & SIDE EFFECTS",
+    "description": "Customers should be clearly informed in advance to mentally prepare (This helps prevent panic and product returns when mild reactions occur).",
+    "common_side_effects": {
+      "title": "Common Side Effects (Generally Acceptable):",
+      "digestive": {
+        "label": "Digestive issues:",
+        "description": "Nausea (often occurs when starting injections or increasing dose), bloating, burping, mild constipation or diarrhea."
+      },
+      "advice": {
+        "label": "Advice:",
+        "description": "These usually resolve on their own after 2–3 weeks as the body adjusts to the medication. It's recommended to eat smaller, more frequent meals and drink plenty of water."
+      }
+    },
+    "contraindications": {
+      "title": "Contraindications (Absolutely DO NOT sell to these groups):",
+      "pregnant": "Women who are pregnant or breastfeeding.",
+      "children": "Children under 18 years old.",
+      "thyroid": "Individuals with a personal or family history of Medullary Thyroid Carcinoma (MTC).",
+      "endocrine": "Individuals with Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).",
+      "pancreatitis": "People with acute pancreatitis or severe kidney failure."
+    }
+  },
+  "trust_badges": {
+    "authentic": "100% Authentic",
+    "non_animal": "Non-Animal Origin",
+    "cold_chain": "Cold Chain Delivery"
+  },
+  "contact": {
+    "tagline": "Weight management support solution for busy people",
+    "connect_with_us": "Connect with us",
+    "contact_us": "Contact Us",
+    "business_hours": "Business hours: 08:00 – 22:00",
+    "hotline": "Hotline: +60 17-892 0613",
+    "email": "Email: pharmacymart@gmail.com",
+    "policies": "Policies",
+    "shipping_policy": "Shipping Policy",
+    "refund_policy": "Refund Policy",
+    "privacy_policy": "Privacy Policy",
+    "shipping_partners": "Shipping Partners"
+  },
+  "policy_pages": {
+    "support_email": "pharmacymart@gmail.com",
+    "back_home": "Back to Home",
+    "shipping": {
+      "title": "Shipping Policy",
+      "sections": {
+        "processing_time": {
+          "title": "1. Processing Time",
+          "description": "All orders are processed within 1-2 business days. Orders are not shipped or delivered on weekends or holidays. If we are experiencing a high volume of orders, shipments may be delayed by a few days. Please allow additional days in transit for delivery."
+        },
+        "shipping_rates": {
+          "title": "2. Shipping Rates & Delivery Estimates",
+          "items": {
+            "standard": "Standard Shipping: 7-14 business days.",
+            "express": "Express Shipping: 3-5 business days.",
+            "charges": "Shipping charges for your order will be calculated and displayed at checkout."
+          }
+        },
+        "tracking": {
+          "title": "3. Shipment Confirmation & Order Tracking",
+          "description": "You will receive a Shipment Confirmation email once your order has shipped containing your tracking number(s). The tracking number will be active within 24 hours."
+        },
+        "customs": {
+          "title": "4. Customs, Duties, and Taxes",
+          "description": "Tizaro is not responsible for any customs and taxes applied to your order. All fees imposed during or after shipping are the responsibility of the customer (tariffs, taxes, etc.)."
+        },
+        "damages": {
+          "title": "5. Damages",
+          "description": "Tizaro is not liable for any products damaged or lost during shipping. If you received your order damaged, please contact the shipment carrier to file a claim. Please save all packaging materials and damaged goods before filing a claim."
+        }
+      }
+    },
+    "refund": {
+      "title": "Refund & Return Policy",
+      "sections": {
+        "returns": {
+          "title": "1. Returns",
+          "description": "You have 30 calendar days to return an item from the date you received it. To be eligible for a return, your item must be unused and in the same condition that you received it. Your item must be in the original packaging (unopened/sealed). Due to health and safety regulations, we cannot accept returns on opened consumables."
+        },
+        "refunds": {
+          "title": "2. Refunds",
+          "description": "Once we receive your item, we will inspect it and notify you that we have received your returned item. We will immediately notify you on the status of your refund after inspecting the item. If your return is approved, we will initiate a refund to your original method of payment (Credit Card/USDT). You will receive the credit within a certain amount of days, depending on your card issuer's policies."
+        },
+        "shipping_costs": {
+          "title": "3. Shipping Costs",
+          "description": "You will be responsible for paying for your own shipping costs for returning your item. Shipping costs are non-refundable."
+        },
+        "contact": {
+          "title": "4. Contact Us",
+          "description": "If you have any questions on how to return your item to us, contact us at: {email}"
+        }
+      }
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": {
+        "information_we_collect": {
+          "title": "1. Information We Collect",
+          "description": "We collect information you provide directly to us when you make a purchase, create an account, or contact us. This includes:",
+          "items": {
+            "name": "Name",
+            "billing": "Billing Address",
+            "shipping": "Shipping Address",
+            "payment": "Payment Information (processed securely via third-party gateways)",
+            "email": "Email Address",
+            "phone": "Phone Number"
+          }
+        },
+        "how_we_use": {
+          "title": "2. How We Use Your Information",
+          "description": "We use the information we collect to:",
+          "items": {
+            "fulfill": "Fulfill and manage your orders.",
+            "communicate": "Communicate with you about your account or transactions.",
+            "marketing": "Send you marketing communications (only if you opted in).",
+            "analyze": "Monitor and analyze trends to improve our website."
+          }
+        },
+        "data_security": {
+          "title": "3. Data Security",
+          "description": "We implement a variety of security measures to maintain the safety of your personal information. Your payment information is encrypted and transmitted via Secure Socket Layer (SSL) technology. We do not store your credit card information on our servers."
+        },
+        "third_party": {
+          "title": "4. Third-Party Disclosure",
+          "description": "We do not sell, trade, or otherwise transfer your Personally Identifiable Information to outside parties unless we provide users with advance notice. This does not include website hosting partners and other parties who assist us in operating our website (e.g., shipping carriers), so long as those parties agree to keep this information confidential."
+        },
+        "cookies": {
+          "title": "5. Cookies",
+          "description": "We use cookies to help us remember and process the items in your shopping cart and understand your preferences for future visits."
+        }
+      }
+    }
+  },
+  "footer": {
+    "copyright": "Copyright © 2025 Tizaro.",
+    "disclaimer": "Medical Disclaimer: This product is a medical weight management support solution. Results may vary depending on individual physiology. The information on the website is for reference only please follow the guidance of healthcare professionals."
+  },
+  "navigation": {
+    "home": "Home",
+    "products": "Products",
+    "contact": "Contact",
+    "account": "Account"
+  },
+  "products_page": {
+    "description": "Browse our complete collection of quality health products",
+    "empty": "No products available at the moment",
+    "search_placeholder": "Search products...",
+    "categories": "Categories",
+    "all_categories": "All Categories",
+    "no_results": "No products found matching your filters",
+    "clear_filters": "Clear Filters",
+    "showing_results": "Showing {count} products"
+  },
+  "cart": {
+    "loading": "Loading cart...",
+    "empty_title": "Cart is empty",
+    "empty_description": "You haven't added any products to your cart yet",
+    "continue_shopping": "Continue shopping",
+    "title": "Cart",
+    "item": "item",
+    "items": "items",
+    "clear_all": "Clear all",
+    "subtotal": "Subtotal:",
+    "shipping": "Shipping:",
+    "discount": "Discount:",
+    "total": "Total:",
+    "checkout": "Checkout"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Find answers to common questions about Tizaro weight management solution",
+    "contact_note": "Still have questions? Contact our support team for personalized assistance.",
+    "items": [
+      {
+        "question": "What is Tizaro and how does it work?",
+        "answer": "Tizaro is a medical weight management solution containing Tirzepatide, which works through a breakthrough Dual Agonist mechanism. It targets both GIP and GLP-1 hormone receptors to control appetite, slow digestion, and boost metabolism, delivering superior weight loss results."
+      },
+      {
+        "question": "How long does it take to see results with Tizaro?",
+        "answer": "Results vary by individual, but most users begin to see noticeable weight loss effects starting from the second month (5mg dose). The 2.5mg starter dose in the first month helps your body adapt to the medication. Clinically, users can expect 15-20% body weight reduction after completing a full treatment course."
+      },
+      {
+        "question": "What are the common side effects?",
+        "answer": "Common side effects include digestive issues such as nausea (especially when starting or increasing doses), bloating, burping, and mild constipation or diarrhea. These usually resolve within 2-3 weeks as your body adjusts. It's recommended to eat smaller, frequent meals and drink plenty of water."
+      },
+      {
+        "question": "Who should NOT use Tizaro?",
+        "answer": "Tizaro should not be used by pregnant or breastfeeding women, children under 18, individuals with personal/family history of Medullary Thyroid Carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2), and people with acute pancreatitis or severe kidney failure."
+      },
+      {
+        "question": "How should I follow the dosage protocol?",
+        "answer": "Tizaro follows an Escalating Ladder protocol: Start with 2.5mg for weeks 1-4 (adaptation phase), then 5mg for weeks 5-8 (weight loss begins). Higher doses of 7.5-10mg or 12.5-15mg may be used for resistant cases or plateaus, but only under medical guidance. Never start with high doses."
+      },
+      {
+        "question": "Is Tizaro safe and authentic?",
+        "answer": "Yes, Tizaro is 100% authentic with synthetic peptide origin and contains no animal-derived ingredients (Non-Animal Origin). We ensure cold chain delivery to maintain product integrity and effectiveness. Always purchase from authorized sources to guarantee authenticity."
+      }
+    ]
+  },
+  "cta_form": {
+    "title": "Get Your Free Consultation",
+    "subtitle": "Leave your information and our expert will contact you for personalized weight management advice",
+    "name_label": "Full Name",
+    "name_placeholder": "Enter your full name",
+    "whatsapp_label": "WhatsApp Number",
+    "phone_placeholder": "123456789",
+    "notes_label": "Additional Notes",
+    "notes_placeholder": "Tell us about your weight management goals or any specific questions...",
+    "submit_button": "Get Free Consultation",
+    "submitting": "Submitting...",
+    "success_message": "Thank you! We will contact you soon via WhatsApp.",
+    "error_message": "Sorry, there was an error. Please try again or contact us directly.",
+    "privacy_note": "Your information is secure and will only be used for consultation purposes."
+  },
+  "social": {
+    "contact_us": "Contact Us",
+    "open_menu": "Open contact menu",
+    "close_menu": "Close contact menu"
+  },
+  "payment": {
+    "method": "Payment Method",
+    "bank_transfer": "Bank Transfer",
+    "bank_transfer_desc": "Pay via bank transfer or QR code",
+    "cod": "Cash on Delivery (COD)",
+    "cod_desc": "Pay when you receive the goods",
+    "select_method": "Please select a payment method"
+  },
+  "chatbot": {
+    "title": "Virtual Assistant",
+    "subtitle": "Always ready to help",
+    "openChat": "Open chat",
+    "close": "Close",
+    "send": "Send message",
+    "inputPlaceholder": "Type your message...",
+    "welcomeMessage": "Hello! How can I help you today?",
+    "greetingMessage": "Hello {name}! How can I assist you today?",
+    "autoResponse": "Thank you for your message. Our team will respond shortly. You can also contact us via WhatsApp for faster assistance.",
+    "form": {
+      "title": "Let's get to know each other",
+      "description": "Please provide your information to start chatting",
+      "name": "Full Name",
+      "namePlaceholder": "Enter your name",
+      "email": "Email",
+      "emailPlaceholder": "Enter your email",
+      "continue": "Continue to Chat"
+    }
+  },
+  "payment_popup": {
+    "title": "Scan QR code to pay",
+    "qr_alt": "Payment QR code",
+    "instructions_title": "Payment instructions",
+    "step1": "Open your banking app",
+    "step2": "Scan the QR code above",
+    "step3": "Confirm information and complete payment",
+    "step4": "Click \"Confirm transfer completed\" button below",
+    "confirm_button": "Confirm transfer completed",
+    "back_button": "Go back",
+    "processing": "Processing..."
+  },
+  "success_page": {
+    "title": "Order Placed Successfully!",
+    "thank_you": "Thank you for your order",
+    "order_id": "Order ID",
+    "description": "We have received your order and will process it shortly. You will receive a confirmation email with order details.",
+    "payment_notice": "We will need about 30 minutes to confirm that you have paid for the item. After we successfully confirm, we will submit the shipping request for you.",
+    "what_next": "What happens next?",
+    "step1": "Order confirmation email will be sent to your registered email",
+    "step2": "Our team will process and prepare your order",
+    "step3": "You will receive tracking information once shipped",
+    "back_home": "Back to Home",
+    "continue_shopping": "Continue Shopping"
+  },
+  "auth": {
+    "errors": {
+      "generic": "Something went wrong. Please try again."
+    },
+    "buttons": {
+      "processing": "Processing..."
+    },
+    "validation": {
+      "email_required": "Please enter a valid email address.",
+      "password_required": "Password must be at least 6 characters."
+    },
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "referral": "Referral code"
+    },
+    "placeholders": {
+      "email": "you@example.com",
+      "password": "Enter your password",
+      "referral": "Referral code (optional)"
+    },
+    "highlights": {
+      "secure": "Security",
+      "encrypted": "Data encrypted end-to-end",
+      "support": "Support",
+      "hours": "Live help whenever you need",
+      "referral": "Referral rewards",
+      "checkout": "Checkout speed",
+      "checkout_fast": "Save your info to checkout faster"
+    },
+    "login": {
+      "badge": "Welcome back",
+      "title": "Sign in to Pharmacy Mart",
+      "subtitle": "Access your account to track orders and checkout faster.",
+      "welcome": "Hello again",
+      "form_title": "Sign in",
+      "cta_label": "Secure login",
+      "action": "Sign in",
+      "no_account": "Don't have an account?",
+      "go_register": "Create one",
+      "success": "Signed in successfully!",
+      "failed": "Invalid email or password.",
+      "back_home": "Back to Home"
+    },
+    "register": {
+      "badge": "New here?",
+      "title": "Create your Pharmacy Mart account",
+      "subtitle": "Save your details and unlock referral perks.",
+      "welcome": "Welcome",
+      "form_title": "Create account",
+      "cta_label": "1-minute signup",
+      "action": "Create account",
+      "referral_hint": "Add your friend's code to collect rewards.",
+      "referral_optional": "Leave blank if you don't have a code.",
+      "has_account": "Already have an account?",
+      "go_login": "Log in",
+      "success": "Account created! You're now signed in.",
+      "back_home": "Back to Home"
+    },
+    "login_required": "Please log in to continue checkout."
+  },
+  "account": {
+    "title": "Your account",
+    "subtitle": "Manage your details and referrals",
+    "login_required": "Please log in to view your account.",
+    "back_home": "Back to Home",
+    "logout": "Logout",
+    "logout_success": "You have been logged out.",
+    "info": {
+      "title": "Profile",
+      "email": "Email",
+      "phone": "Phone"
+    },
+    "referral": {
+      "title": "Referral",
+      "description": "Share this link with friends to earn rewards.",
+      "label": "Active",
+      "code": "Code:",
+      "none": "Not available",
+      "link_label": "Referral link",
+      "copy": "Copy link",
+      "copied": "Referral link copied!",
+      "copied_short": "Copied!",
+      "copy_failed": "Couldn't copy link. Please try again.",
+      "unavailable": "Referral link unavailable"
+    }
+  }
+}
